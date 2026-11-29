@@ -6700,7 +6700,7 @@
 				)
 			)
 		)
-		(property "Mouser#" "71-CRCW1206-4.99K-E3 "
+		(property "Mouser#" "71-CRCW12064K99FKEAC "
 			(at 125.73 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6997,7 +6997,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 139.954 92.964 90)
 			(hide yes)
 			(show_name no)
@@ -7052,7 +7052,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "71-CRCW0603-10.7K-E3 "
 			(at 139.7 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -7359,119 +7359,6 @@
 			(project "RML Switching Converter"
 				(path "/3fe68f58-dcb1-40f3-881d-2a06abdc71f5"
 					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 151.13 133.35 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1cd35da0-f152-4690-a700-ba203dab5d66")
-		(property "Reference" "C8"
-			(at 156.21 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.33uF"
-			(at 156.21 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.0952 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 151.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey#" ""
-			(at 151.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG#" ""
-			(at 151.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser#" ""
-			(at 151.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "23d5c44c-6cb8-422b-bc9c-74d496acc8b7")
-		)
-		(pin "2"
-			(uuid "0983c11c-beb3-4b2c-bc35-3beab52f90db")
-		)
-		(instances
-			(project "RML Switching Converter"
-				(path "/3fe68f58-dcb1-40f3-881d-2a06abdc71f5"
-					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -7801,7 +7688,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 110.744 115.316 90)
 			(hide yes)
 			(show_name no)
@@ -7856,7 +7743,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "71-CRCW0603-22.1K-E3 "
 			(at 111.76 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7914,7 +7801,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_MD-4040"
 			(at 138.43 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -8142,7 +8029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 143.51 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -8219,7 +8106,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "512-ES1JFL"
 			(at 143.51 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -8379,6 +8266,17 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
+			(at 22.86 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser#" "667-ERJ-P06F2323V"
 			(at 22.86 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8629,7 +8527,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 133.604 108.966 90)
 			(hide yes)
 			(show_name no)
@@ -8684,7 +8582,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "71-CRCW0603-1.24K-E3"
 			(at 134.62 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8982,7 +8880,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
 			(at 147.32 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9059,7 +8957,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "78-BAT54WS-G3-18 "
 			(at 147.32 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9316,7 +9214,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 154.6352 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9371,7 +9269,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "81-GRM31CR71E106KA12"
 			(at 153.67 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9496,7 +9394,7 @@
 				)
 			)
 		)
-		(property "Value" "0.33uF"
+		(property "Value" "22uF"
 			(at 138.43 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9506,7 +9404,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 142.5448 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9561,7 +9459,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "963-EMK325B7226KMHP"
 			(at 143.51 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9697,7 +9595,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 106.68 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9721,6 +9619,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 96.52 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser#" "80-C0603C102J5G "
+			(at 106.68 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9890,6 +9799,17 @@
 				)
 			)
 		)
+		(property "Mouser#" "791-RMC1/10K2002FTP "
+			(at 22.86 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8c79ab5f-126c-465d-88c9-f7d37392e636")
 		)
@@ -10049,7 +9969,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 126.6952 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10104,7 +10024,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "81-GRM31A5C2J100JW1D "
 			(at 125.73 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10472,7 +10392,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 96.52 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10549,7 +10469,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "512-ES1JFL"
 			(at 96.52 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -10809,7 +10729,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMB_Handsoldering"
 			(at 165.1 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -10864,7 +10784,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "833-SMBJ5350B-TP "
 			(at 165.1 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -11241,6 +11161,118 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 151.13 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b69a053d-f9e5-46b9-be38-1fd83feb9351")
+		(property "Reference" "C8"
+			(at 156.21 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22uF"
+			(at 156.21 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 152.0952 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 151.13 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey#" ""
+			(at 151.13 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG#" ""
+			(at 151.13 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser#" "963-EMK325B7226KMHP"
+			(at 151.13 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f11bcee6-5174-4d6e-aab5-9472e2bb3806")
+		)
+		(pin "2"
+			(uuid "77d71287-564b-4cdb-93c9-f39266a4fb3b")
+		)
+		(instances
+			(project "RML Switching Converter"
+				(path "/3fe68f58-dcb1-40f3-881d-2a06abdc71f5"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 228.6 97.79 0)
 		(unit 1)
@@ -11545,7 +11577,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 117.094 115.316 90)
 			(hide yes)
 			(show_name no)
@@ -11600,7 +11632,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "754-RL0816S-R33-F "
 			(at 118.11 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11898,6 +11930,17 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
+			(at 22.86 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser#" "667-ERJ-P06F2323V"
 			(at 22.86 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -12285,7 +12328,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 110.7948 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12340,7 +12383,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "581-06033D334K"
 			(at 111.76 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12792,7 +12835,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 129.54 95.5548 0)
 			(hide yes)
 			(show_name no)
@@ -12847,7 +12890,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "81-ZRB18AR61E106ME1L "
 			(at 125.73 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -12904,7 +12947,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 126.0348 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12959,7 +13002,7 @@
 				)
 			)
 		)
-		(property "Mouser#" ""
+		(property "Mouser#" "581-06033D334K"
 			(at 127 109.22 0)
 			(hide yes)
 			(show_name no)
