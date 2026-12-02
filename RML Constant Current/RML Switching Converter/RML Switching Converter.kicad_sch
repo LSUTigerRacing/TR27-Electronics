@@ -7800,7 +7800,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_MD-4040"
+		(property "Footprint" "Custom:L_Sumida_RPT109"
 			(at 133.35 116.84 0)
 			(hide yes)
 			(show_name no)
