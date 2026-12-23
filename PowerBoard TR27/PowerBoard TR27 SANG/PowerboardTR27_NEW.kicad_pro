@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -520,8 +517,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -665,7 +662,7 @@
         "uuid": "e25145ff-cb0f-4a58-9c3d-17a76abbbc76"
       }
     ],
-    "used_designators": "#FLG1,#PWR1-193,C1-68,CL1-3,CR1-2,D1-31,F1-15,FB1,IC1,J1-31,L2-3,P1,Q1-4,R1-100,REXT1,R_ENB1-2,R_ENT1-2,R_FBB1-2,R_FBT1-2,SW2-3,U1-14,Y2",
+    "used_designators": "#PWR1-193,D1-31,Y2,FB1,C1-68,SW2-3,U1-14,CL1-3,IC1,CR1-2,F1-15,R_ENB1-2,J1-31,L2-3,R_ENT1-2,R1-100,#FLG1,R_FBB1-2,REXT1,P1,Q1-4,R_FBT1-2",
     "variants": []
   },
   "sheets": [

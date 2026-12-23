@@ -27651,9 +27651,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LM74900QRGERQ1:IC_LM74900QRGERQ1"
+		(property "Footprint" "LM74900QRGERQ1(1):IC_LM74900QRGERQ1"
 			(at 102.87 57.785 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39645,7 +39644,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical"
 			(at 136.525 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -40967,7 +40966,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:DDA0008E_N"
+		(property "Footprint" "buck:DDA0008E_N"
 			(at 314.96 57.785 0)
 			(hide yes)
 			(show_name no)
@@ -52458,7 +52457,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CONN_428202213"
+		(property "Footprint" "428202213:CONN_428202213"
 			(at 27.305 31.75 0)
 			(hide yes)
 			(show_name no)
