@@ -74,6 +74,11 @@
           "gap": 0.0,
           "via_gap": 0.0,
           "width": 0.0
+        },
+        {
+          "gap": 0.2,
+          "via_gap": 0.0,
+          "width": 0.35
         }
       ],
       "drc_exclusions": [],
@@ -146,7 +151,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.15,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -159,7 +164,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -210,7 +215,9 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.15,
+        0.35
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -509,7 +516,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.25,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -520,7 +527,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -755,7 +762,7 @@
         "uuid": "4a4b90c0-180a-4b9c-92a1-c2b0bd17b3c9"
       }
     ],
-    "used_designators": "U3-15,U22-24,U28-29,U31,CSense8-10,D1-102,T2-3,#PWR7,#PWR9,#PWR16-30,#PWR33-236,Y1,Q2-22,R2-134,#FLG2,H1-5,SW2-3,FB1,C10,C13-67,C71-72,C74-76,C78,CIN1-2,J2,J4-6,IC1-7,RSense8-10",
+    "used_designators": "U3-15,U22-24,U28-29,U31,CSense8-10,D1-102,T2-3,#PWR7,#PWR9,#PWR16-30,#PWR33-238,Y1,Q2-22,R2-134,#FLG2,H1-5,SW2-3,FB1,C10,C13-67,C71-72,C74-76,C78,CIN1-2,J2,J4-6,IC1-7,RSense8-10",
     "variants": []
   },
   "sheets": [
